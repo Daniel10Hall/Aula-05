@@ -109,6 +109,8 @@ api.MapGet("/{id:int}", (int id) =>
 .Produces<TestResult>(StatusCodes.Status200OK)
 .Produces<ApiError>(StatusCodes.Status404NotFound);
 
+int quantidade = "valor inválido";
+
 api.MapPost("/", (CreateTestResultRequest request) =>
 {
     var validation = ValidateRequest(request);
